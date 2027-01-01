@@ -1,0 +1,9 @@
+
+name = "adventurers-api"
+main = "src/index.js"
+compatibility_date = "2026-12-21"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+ADMIN_EMAIL = "v4756123@gmail.com"
+FRONTEND_ORIGIN = "https://adventurers-club.pages.dev"
